@@ -10,3 +10,5 @@
 * Mobile Documentation
     * [Local Development Setup](https://github.com/scorelab/LabelLab/wiki/Mobile-Development-Setup)
     * [Screenshots with Description](https://github.com/scorelab/LabelLab/wiki/Mobile-Screenshots)
+* Other
+    * [Code of Conduct](https://github.com/scorelab/LabelLab/wiki/Code-of-Conduct)
