@@ -9,6 +9,7 @@ pip freeze >requirements.txt
 
 * `MySQL` - Preferrably MySQL 5.7 database is used.
 * `SQLAlchemy` - An SQL ORM for utilizing the MySQL database.
+* `Cmake` - Can be installed by following the instructions provided [here](https://cmake.org/install/).
 
 ## Setup Instructions
 
