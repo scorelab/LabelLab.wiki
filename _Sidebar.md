@@ -11,6 +11,9 @@
     * [Local Development Setup](https://github.com/scorelab/LabelLab/wiki/Mobile-Development-Setup)
     * [Screenshots with Description](https://github.com/scorelab/LabelLab/wiki/Mobile-Screenshots)
 * GSoC Project Reports
+    * 2019
+        * [Tushar Varshney](https://github.com/scorelab/GSoC/blob/master/GSoC-2019/TusharVarshney-LabelLab.md)
+        * [Udesh Kumarasinghe](https://github.com/scorelab/GSoC/blob/master/GSoC-2019/Udesh-Kumarasignhe-LabelLab.md)
     * 2020
         * [Aditya Bhatnagar](https://github.com/scorelab/GSoC/blob/master/GSoC-2020/Aditya-Bhatnagar-Labellab-Revamp-the-web-application.md)
         * [Lakshyajeet Dwivedee](https://github.com/scorelab/GSoC/blob/master/GSoC-2020/Lakshyajeet-Dwivedee-Integrate-ML-module-for-LabelLab.md)
