@@ -10,8 +10,12 @@
 * Mobile Documentation
     * [Local Development Setup](https://github.com/scorelab/LabelLab/wiki/Mobile-Development-Setup)
     * [Screenshots with Description](https://github.com/scorelab/LabelLab/wiki/Mobile-Screenshots)
-* Gsoc Project Reports
-    * 2022
+* GSoC Project Reports
+    * 2020
+        * [Aditya Bhatnagar](https://github.com/scorelab/GSoC/blob/master/GSoC-2020/Aditya-Bhatnagar-Labellab-Revamp-the-web-application.md)
+        * [Lakshyajeet Dwivedee](https://github.com/scorelab/GSoC/blob/master/GSoC-2020/Lakshyajeet-Dwivedee-Integrate-ML-module-for-LabelLab.md)
+        * [Sashika Nawarathne](https://github.com/scorelab/GSoC/blob/master/GSoC-2020/Sashika-Nawarathne-LabelLab-Updating-the-mobile-application.md)
+    * 2021
         * [Amlan Kumar Nandy](https://github.com/scorelab/GSoC/blob/master/GSoC-2021/13-Amlan-Kumar%20Nandy-LabelLab-Improve-Team-Management-and-Collaborative-Experience.md)
 * Other
     * [Code of Conduct](https://github.com/scorelab/LabelLab/wiki/Code-of-Conduct)
