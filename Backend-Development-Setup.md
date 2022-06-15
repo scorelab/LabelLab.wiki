@@ -60,7 +60,7 @@ virtualenv -p /usr/bin/python3.7 venv
 * For Windows -
 
 ```
-.\venv\Scripts\activate.bat
+venv\Scripts\activate.bat
 ```
 
 * For Linux/MacOS -
