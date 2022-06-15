@@ -16,7 +16,7 @@ pip freeze >requirements.txt
 1. Create a database in MySQL.
 
 ```
-CREATE DATABASE IF NOT EXISTS labellab ;
+CREATE DATABASE IF NOT EXISTS labellab;
 ```
 
 2. Go into the `labellab-flask` folder.
