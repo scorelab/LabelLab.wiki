@@ -16,7 +16,7 @@ pip freeze >requirements.txt
 1. Create a database in MySQL.
 
 ```
-CREATE {DATABASE | SCHEMA} [IF NOT EXISTS] labellab
+CREATE DATABASE IF NOT EXISTS labellab ;
 ```
 
 2. Go into the `labellab-flask` folder.
@@ -60,7 +60,7 @@ virtualenv -p /usr/bin/python3.7 venv
 * For Windows -
 
 ```
-.\venv\Source\activate.bat
+.\venv\Scripts\activate.bat
 ```
 
 * For Linux/MacOS -
