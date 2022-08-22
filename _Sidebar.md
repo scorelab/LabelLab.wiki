@@ -3,6 +3,7 @@
 * [Home](https://github.com/scorelab/LabelLab/wiki)
 * Backend Documentation
     * [Local Development Setup](https://github.com/scorelab/LabelLab/wiki/Backend-Development-Setup)
+    * [Sendinblue Setup](https://github.com/scorelab/LabelLab/wiki/Sendinblue-Setup)
 * Frontend Documentation
     * [Local Development Setup](https://github.com/scorelab/LabelLab/wiki/Frontend-Development-Setup)
     * [Screenshots with Description](https://github.com/scorelab/LabelLab/wiki/Frontend-Screenshots)
