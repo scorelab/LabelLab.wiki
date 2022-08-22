@@ -1,5 +1,3 @@
-## Sendinblue Setup Instructions
-
 1. Create an account on [Sendinblue](https://www.sendinblue.com/).
 2. Log into your account and, on the top right side of the dashboard, click on the section with your username:
 
