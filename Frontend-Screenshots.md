@@ -57,3 +57,31 @@
 * Web sockets are used here to maintain a live feed of messages.
 
 ![Chat System](https://user-images.githubusercontent.com/45410599/128378626-0f37d041-9e8f-4d88-84a3-8fc7686ffcf2.gif)
+
+## Issue Tracking System
+
+* Project members can create issues within a project. A list of all such issues can be viewed in the `Project Issues` section inside a project.
+* An issue contains a title, a brief description and the category. It can optionally have a due date, priority, current status and can be associated with an entity (e.g. Image, Model, Label etc).
+* Project admin can assign an issue to a particular project member and a team.
+* Issues can be associated with activity logs to track and display its progress
+* In `Project Issues` section, issues can filtered on the basis of `category`, `team` and asociated `entity`.
+* Issue details of a particular issue can be viewed and edited. 
+* To improve collaboration, each issue is associated with a comment section where the project members can discuss upon the issue.
+* Associated activity of the issue can be viewed in the activity section besides comment section.
+
+## Notification and Emailing System
+
+* User is notified in case of following events :
+    * added to a project
+    * added to team
+    * assigned an issue
+    * assigned issue is updated
+    * someone comments on assigned issue
+    * mentioned in team chat
+* User will also receive email notifications regarding above activites  
+
+## Project Analytics
+
+* Project Analytics can be viewed in the `Project Analytics` section inside a project.
+* One can view the number of labels created every month and the label distribution.
+* Detailed issue analytics are also provided. Composition of issues on the basis of category, status and priority can be viewed.
