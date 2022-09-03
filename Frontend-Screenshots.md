@@ -69,6 +69,8 @@
 * To improve collaboration, each issue is associated with a comment section where the project members can discuss upon the issue.
 * Associated activity of the issue can be viewed in the activity section besides comment section.
 
+[![Issue Tracking System](https://user-images.githubusercontent.com/76858666/188283515-7caeabbe-ec05-40dd-83c3-cdee2d410c43.png)](https://user-images.githubusercontent.com/76858666/188283317-816e5904-0779-42f4-a002-024365044280.mp4)
+
 ## Notification and Emailing System
 
 * User is notified in case of following events :
