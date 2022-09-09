@@ -110,3 +110,14 @@
     <img src='https://user-images.githubusercontent.com/45410599/125155702-50586a80-e17f-11eb-8983-34845e7eee64.jpg' height='450px' style={margin-right:10px;} />
     <img src='https://user-images.githubusercontent.com/45410599/125155701-4fbfd400-e17f-11eb-8cbd-b911ced385d1.jpg' height='450px' style={margin-right:10px;} />
 </div>
+
+# Creating New Issue
+
+* Project members can create issues within a project. A list of all such issues can be viewed in the `Project Issues` section inside a project.
+* After providing a name, description, and category, the issue will be created for you.
+* Issue details of a particular issue can be viewed and edited.
+<div style={display: flex;}>
+    <img src='https://user-images.githubusercontent.com/56160262/189413488-8568bec6-a10c-4fde-b200-292851a0cb94.jpeg' height='450px' style={margin-right:10px;} />
+    <img src='https://user-images.githubusercontent.com/56160262/189413482-940447ab-dc61-4761-aaac-8592082ed28e.jpeg' height='450px' style={margin-right:10px;} />
+    <img src='https://user-images.githubusercontent.com/56160262/189415795-df0988d1-5cba-417f-aedd-3cf1cd565c5b.jpeg' height='450px' style={margin-right:10px;} />
+</div>
