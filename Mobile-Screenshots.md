@@ -121,3 +121,9 @@
     <img src='https://user-images.githubusercontent.com/56160262/189413482-940447ab-dc61-4761-aaac-8592082ed28e.jpeg' height='450px' style={margin-right:10px;} />
     <img src='https://user-images.githubusercontent.com/56160262/189415795-df0988d1-5cba-417f-aedd-3cf1cd565c5b.jpeg' height='450px' style={margin-right:10px;} />
 </div>
+
+
+## Comment Functionality
+
+* To improve collaboration, each issue is associated with a comment section where the project members can discuss upon the issue.
+<img src='https://user-images.githubusercontent.com/56160262/189493496-168b7e07-9fd6-4744-ac50-1cf51e9200c2.gif' height='450px' style={margin-right:10px;} />
