@@ -117,13 +117,12 @@
 * After providing a name, description, and category, the issue will be created for you.
 * Issue details of a particular issue can be viewed and edited.
 <div style={display: flex;}>
-    <img src='https://user-images.githubusercontent.com/56160262/189413488-8568bec6-a10c-4fde-b200-292851a0cb94.jpeg' height='450px' style={margin-right:10px;} />
-    <img src='https://user-images.githubusercontent.com/56160262/189413482-940447ab-dc61-4761-aaac-8592082ed28e.jpeg' height='450px' style={margin-right:10px;} />
-    <img src='https://user-images.githubusercontent.com/56160262/189415795-df0988d1-5cba-417f-aedd-3cf1cd565c5b.jpeg' height='450px' style={margin-right:10px;} />
+        <img src='https://user-images.githubusercontent.com/56160262/189531716-3f9bbc68-2442-4d4b-a303-1e9c767a1d07.gif' height='450px' style={margin-right:10px;} />
+    <img src='https://user-images.githubusercontent.com/56160262/189531181-e03028ed-074b-40a3-8aee-a023d82fc33e.gif' height='450px' style={margin-right:10px;} />
+    <img src='https://user-images.githubusercontent.com/56160262/189531542-0f670ad5-02f8-451f-975e-da92ce0d374c.gif' height='450px' style={margin-right:10px;} />
 </div>
-
 
 ## Comment Functionality
 
 * To improve collaboration, each issue is associated with a comment section where the project members can discuss upon the issue.
-<img src='https://user-images.githubusercontent.com/56160262/189493496-168b7e07-9fd6-4744-ac50-1cf51e9200c2.gif' height='450px' style={margin-right:10px;} />
+<img src='https://user-images.githubusercontent.com/56160262/189530603-28ffe42e-b73d-4f7c-bf07-561967460d98.gif' height='450px' style={margin-right:10px;} />
