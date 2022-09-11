@@ -89,3 +89,5 @@
 * Project Analytics can be viewed in the `Project Analytics` section inside a project.
 * One can view the number of labels created every month and the label distribution.
 * Detailed issue analytics are also provided. Composition of issues on the basis of category, status and priority can be viewed.
+
+![analytics short](https://user-images.githubusercontent.com/76858666/189516990-fddaf9e2-011d-48d8-9b69-8efc5418d230.gif)
