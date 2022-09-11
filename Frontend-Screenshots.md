@@ -80,7 +80,9 @@
     * assigned issue is updated
     * someone comments on assigned issue
     * mentioned in team chat
-* User will also receive email notifications regarding above activites  
+* User will also receive email notifications regarding above activites 
+![notification list](https://user-images.githubusercontent.com/76858666/189516880-63061896-b467-47ad-b26f-02a1b31b801b.gif)
+![email-system](https://user-images.githubusercontent.com/76858666/189420123-57a46517-b488-4799-a4bb-bf51aada7972.png)
 
 ## Project Analytics
 
