@@ -21,5 +21,8 @@
         * [Sashika Nawarathne](https://github.com/scorelab/GSoC/blob/master/GSoC-2020/Sashika-Nawarathne-LabelLab-Updating-the-mobile-application.md)
     * 2021
         * [Amlan Kumar Nandy](https://github.com/scorelab/GSoC/blob/master/GSoC-2021/13-Amlan-Kumar%20Nandy-LabelLab-Improve-Team-Management-and-Collaborative-Experience.md)
+    * 2022
+        * [Vaishnavi Gupta](https://github.com/scorelab/GSoC/blob/master/GSoC-2022/13-Vaishnavi-Gupta-LabelLab-Improve-Collaborative-Experience-and-Version-Tracking-System.md)
+        * [Nishant Andoriya](https://github.com/scorelab/GSoC/blob/master/GSoC-2022/14-Nishant-Andoriya-LabelLab-Ticketing-Issue-Tracking-System.md)
 * Other
     * [Code of Conduct](https://github.com/scorelab/LabelLab/wiki/Code-of-Conduct)
